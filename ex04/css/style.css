@@ -1,0 +1,125 @@
+
+   :root {
+  --primary: #0D47A1;
+  --primary-light: #1976D2;
+  --accent: #D32F2F;
+  --bg-page: #F4F7FB;
+  --bg-card: #FFFFFF;
+  --text-main: #1E293B;
+  --text-muted: #475569;
+  --radius: 12px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.7;
+  margin: 0;
+  padding: 28px 16px;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+}
+
+.baiviet {
+  max-width: 820px;
+  margin: 0 auto;
+  background-color: var(--bg-card);
+  padding: 32px 36px;
+  border-radius: var(--radius);
+  box-shadow: 0 10px 30px rgba(13, 71, 161, 0.08);
+}
+
+h1 {
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--primary);
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  margin: 0 0 20px 0;
+  line-height: 1.25;
+}
+
+h1 span {
+  display: block;
+  font-size: 0.65em;
+  font-weight: 500;
+  text-transform: none;
+  letter-spacing: 0;
+  color: var(--text-muted);
+  margin-top: 6px;
+}
+
+.anh-banner {
+  display: block;
+  width: 100%;
+  max-height: 320px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  margin: 18px 0 22px 0;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.12);
+}
+
+p {
+  margin: 14px 0;
+  font-size: 16px;
+}
+
+.baiviet > p.mo-dau::first-letter {
+  color: var(--accent);
+  font-size: 3.1rem;
+  font-weight: 800;
+  float: left;
+  line-height: 0.92;
+  padding: 2px 10px 0 0;
+}
+
+.thanh-tieu-de-phu {
+  background: linear-gradient(90deg, var(--primary-light), var(--primary));
+  color: #FFFFFF;
+  text-align: right;
+  padding: 9px 16px;
+  margin: 24px 0 14px 0;
+  border-radius: 6px;
+  border-right: 4px solid var(--accent);
+  font-weight: 700;
+  font-size: 15px;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 12px 10px;
+  }
+
+  .baiviet {
+    padding: 20px 16px;
+    border-radius: 10px;
+  }
+
+  h1 {
+    font-size: 21px;
+  }
+
+  .anh-banner {
+    max-height: 210px;
+  }
+
+  p {
+    font-size: 15px;
+  }
+
+  .baiviet > p.mo-dau::first-letter {
+    font-size: 2.5rem;
+    padding-right: 8px;
+  }
+
+  .thanh-tieu-de-phu {
+    text-align: left;
+    border-right: none;
+    border-left: 4px solid var(--accent);
+    font-size: 14px;
+  }
+}
