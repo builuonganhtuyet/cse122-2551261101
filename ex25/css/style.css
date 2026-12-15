@@ -1,0 +1,20 @@
+:root {
+  --card-img-height: 180px;
+  --card-shadow-hover: 0 10px 24px rgba(15, 23, 42, 0.14);
+  --transition-fast: 0.2s ease;
+}
+
+.card-img-top {
+  height: var(--card-img-height);
+  object-fit: cover;
+  display: block;
+}
+
+.card {
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--card-shadow-hover);
+}
