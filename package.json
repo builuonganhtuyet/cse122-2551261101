@@ -1,0 +1,10 @@
+{
+  "name": "cse122-2551261101",
+  "version": "1.0.0",
+  "description": "Bài tập thực hành môn Lập trình Web - CSE122 (TLU)",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "author": "Bui Luong Anh Tuyet",
+  "license": "MIT"
+}
