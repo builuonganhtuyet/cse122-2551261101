@@ -150,6 +150,42 @@
       </div>
 
     <!-- [Bước 5: Dialog và Script sẽ dán vào đây] -->
+     <!-- Hộp thoại chi tiết (Dialog) -->
+    <dialog class="dialog" id="md">
+      <div class="dialog-header">
+        <h5 class="dialog-title" id="mdTitle"></h5>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="dialog"
+          aria-label="Đóng"
+        ></button>
+      </div>
+      <div class="dialog-body" id="mdBody"></div>
+      <div class="dialog-footer">
+        <button
+          type="button"
+          class="btn-solid theme-secondary"
+          data-bs-dismiss="dialog"
+        >
+          Đóng
+        </button>
+      </div>
+    </dialog>
+
+    <script type="module">
+      const dialog = document.getElementById("md");
+      const titleEl = document.getElementById("mdTitle");
+      const bodyEl = document.getElementById("mdBody");
+
+      dialog.addEventListener("show.bs.dialog", (event) => {
+        const button = event.relatedTarget;
+        if (!button) return;
+
+        titleEl.textContent = button.getAttribute("data-title") || "";
+        bodyEl.textContent = button.getAttribute("data-info") || "";
+      });
+    </script>
 
     <script
       type="module"
