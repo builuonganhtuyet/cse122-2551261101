@@ -16,6 +16,7 @@ cse122-2551261101/
 ├── ex12/         # Ứng dụng In lịch tờ
 ├── ex25/         # Trang du lịch với Bootstrap 6 Navbar & Grid
 ├── ex26/         # Form đăng ký CLB Lập trình Web với Bootstrap
+ex12/
 ├── .gitignore
 ├── package.json
 └── README.md
