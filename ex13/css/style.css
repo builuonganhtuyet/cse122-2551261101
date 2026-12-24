@@ -66,10 +66,10 @@ body {
 }
 
 .loi-chao p {
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: "Times New Roman", "Noto Serif", "Segoe UI", Arial, sans-serif;
     font-size: var(--greeting-size);
     color: var(--color-greeting);
-}s
+}
 
 .chi-doc-man-hinh {
     position: absolute;
