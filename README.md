@@ -15,6 +15,7 @@ cse122-2551261101/
 ├── ex11/       # Thư viện ảnh danh thắng Việt Nam
 ├── ex12/       # Ứng dụng In lịch tờ
 ├── ex13/       # Đồng hồ điện tử và lời chào theo thời gian thực
+├── ex14/       # 6 kỳ quan thiên nhiên Việt Nam
 ├── ex25/       # Trang du lịch với Bootstrap 6 Navbar & Grid
 ├── ex26/       # Form đăng ký CLB Lập trình Web với Bootstrap
 ├── .gitignore
