@@ -51,3 +51,31 @@ main { width: 100%; max-width: 720px; }
   color: transparent;
   -webkit-text-fill-color: transparent;
 }
+.anh {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  --fx-gray: 0;
+  --fx-invert: 0;
+  --fx-blur: 0px;
+  --fx-alpha: 1;
+  --fx-shadow-1: 0 0 0 transparent;
+  --fx-shadow-2: 0 0 0 transparent;
+  filter: grayscale(var(--fx-gray)) invert(var(--fx-invert)) blur(var(--fx-blur)) opacity(var(--fx-alpha)) drop-shadow(var(--fx-shadow-1)) drop-shadow(var(--fx-shadow-2));
+  transform: none;
+  transition: filter .5s ease, transform .5s ease;
+}
+
+.anh[data-effect="gray"]        { --fx-gray: 1; }
+.anh[data-effect="xray"]        { --fx-gray: 1; --fx-invert: 1; }
+.anh[data-effect="invert"]      { --fx-invert: 1; }
+.anh[data-effect="fliph"]       { transform: scaleX(-1); }
+.anh[data-effect="flipv"]       { transform: scaleY(-1); }
+.anh[data-effect="glow"]        { --fx-shadow-1: 0 0 8px var(--color-glow); --fx-shadow-2: 0 0 20px var(--color-glow); }
+.anh[data-effect="shadow"]      { --fx-shadow-1: 4px 4px 4px var(--color-shadow); }
+.anh[data-effect="bold-shadow"] { --fx-shadow-1: 3px 3px 0 var(--color-shadow); --fx-shadow-2: 6px 6px 0 var(--color-shadow); }
+.anh[data-effect="dropshadow"]  { --fx-shadow-1: 0 10px 12px var(--color-shadow); }
+.anh[data-effect="blur"]        { --fx-blur: 3px; }
+.anh[data-effect="wave"]        { filter: url(#song); }
+.anh[data-effect="mask"]        { -webkit-mask-image: radial-gradient(circle, #000 50%, transparent 75%); mask-image: radial-gradient(circle, #000 50%, transparent 75%); }
+.anh[data-effect="alpha"]       { --fx-alpha: .4; }
