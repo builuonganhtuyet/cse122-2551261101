@@ -91,3 +91,22 @@ h1 span {
 .huong-vi li {
   break-inside: avoid;
 }
+@media (max-width: 700px) {
+  .cot-bai {
+    grid-template-columns: 1fr;
+  }
+
+  .huong-vi ul {
+    columns: 1;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #1a1714;
+    --color-text: #e8e3dc;
+    --color-primary: #FF8A3D;
+    --color-green: #66BB6A;
+    --color-green-bg: #16241a;
+  }
+}
