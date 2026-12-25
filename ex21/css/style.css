@@ -137,3 +137,35 @@ img {
   gap: 10px;
   padding: 20px 10px;
 }
+@media (max-width: 768px) {
+  body {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "qc";
+  }
+
+  .banner__title {
+    font-size: 1.15rem;
+  }
+
+  .ads {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #121212;
+    --color-surface: #1e1e1e;
+    --color-text: #eaeaea;
+    --color-heading: #ef5350;
+    --color-border: #333333;
+    --color-highlight: #5c4a00;
+    --color-highlight-text: #ffe9a8;
+  }
+}
