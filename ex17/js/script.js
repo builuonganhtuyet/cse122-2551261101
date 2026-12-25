@@ -42,4 +42,23 @@ function hienThiKetQua(input, hamKiemTra) {
   tb.className = "tb ok";
   tb.textContent = "✓ Hợp lệ";
   return true;
-}
+}hoten.addEventListener("input", () => hienThiKetQua(hoten, kiemTraHoTen));
+email.addEventListener("input", () => hienThiKetQua(email, kiemTraEmail));
+matkhau.addEventListener("input", () => {
+  hienThiKetQua(matkhau, kiemTraMatKhau);
+  if (xacnhan.value !== "") hienThiKetQua(xacnhan, kiemTraXacNhan);
+});
+xacnhan.addEventListener("input", () => hienThiKetQua(xacnhan, kiemTraXacNhan));
+
+form.addEventListener("submit", (e) => {
+  e.preventDefault();
+  const ketQua = [
+    hienThiKetQua(hoten, kiemTraHoTen),
+    hienThiKetQua(email, kiemTraEmail),
+    hienThiKetQua(matkhau, kiemTraMatKhau),
+    hienThiKetQua(xacnhan, kiemTraXacNhan),
+  ];
+  if (ketQua.every((x) => x === true)) {
+    alert("Đăng ký thành công!");
+  }
+});
