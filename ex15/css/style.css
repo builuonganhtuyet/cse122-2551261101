@@ -71,3 +71,38 @@ body {
   overflow-x: auto;
   white-space: nowrap;
 }
+.ban-phim {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--gap);
+}
+
+.nut {
+  height: 56px;
+  border: none;
+  border-radius: 10px;
+  color: var(--btn-text);
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.15s, transform 0.05s;
+}
+
+.nut:hover {
+  filter: brightness(1.2);
+}
+
+.nut:active {
+  transform: scale(0.95);
+}
+
+.nut:focus-visible {
+  outline: 2px solid var(--screen-text);
+  outline-offset: 2px;
+}
+
+.nut-so    { background: var(--btn-number); }
+.nut-tinh  { background: var(--btn-operator); }
+.nut-xoa   { background: var(--btn-clear); }
+.nut-bang  { background: var(--btn-equal); }
+.nut-khong { grid-column: span 2; }
