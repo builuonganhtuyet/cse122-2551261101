@@ -40,3 +40,30 @@ body {
   border-radius: 8px;
   box-shadow: 0 6px 16px var(--color-img-shadow);
 }
+.title {
+  margin: 0 0 16px;
+  font-size: 28px;
+  color: var(--color-title);
+  text-shadow: 2px 2px 0 var(--color-title-shadow-1), 4px 4px 6px var(--color-title-shadow-2);
+}
+
+.box {
+  padding: 16px 20px;
+  border: 2px dashed var(--color-border);
+  border-radius: 8px;
+}
+
+.box p {
+  margin: 0 0 12px;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+.box p:last-child {
+  margin-bottom: 0;
+}
+
+.keyword {
+  color: var(--color-keyword);
+  font-weight: bold;
+}
