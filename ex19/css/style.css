@@ -67,3 +67,25 @@ body {
   color: var(--color-keyword);
   font-weight: bold;
 }
+@media (max-width: 768px) {
+  .page {
+    grid-template-columns: 1fr;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #1b1b1b;
+    --color-text: #e6e6e6;
+    --color-title: #E6C34A;
+    --color-title-shadow-1: #5a4600;
+    --color-title-shadow-2: rgba(0, 0, 0, 0.6);
+    --color-border: #FF9A2E;
+    --color-keyword: #FF6B6B;
+    --color-img-shadow: rgba(0, 0, 0, 0.8);
+  }
+}
